@@ -6,8 +6,12 @@
 ## cmdline
 
 ~~~sh
+mkdir build
+cd build
+
 cmake -DCMAKE_VERBOSE_MAKEFILE=ON -DCMAKE_VERBOSE_MAKEFILE=ON -DVSTSDK_PATH=/usr/include/pluginterfaces ..
-make
+
+make -j8
 ~~~
 
 
