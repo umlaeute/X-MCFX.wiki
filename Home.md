@@ -1,1 +1,1 @@
-Welcome to the X-MCFX wiki!
+- [Building On Linux](Building-On-Linux)
