@@ -40,11 +40,11 @@ sudo apt install build-essential cmake pkg-config libfftw3-dev libsoxr-dev libx1
 ~~~sh
 mkdir build; cd build
 
-cmake -DCMAKE_VERBOSE_MAKEFILE=ON -DVSTSDK_PATH=/usr/include/pluginterfaces
+cmake -DCMAKE_VERBOSE_MAKEFILE=ON -DVSTSDK_PATH=/usr/include/pluginterfaces ..
 make -j$(nproc)
 ~~~
 
-for a more interactive configuration experience, you can also run `cmake-gui ..` (obviously, you'll need to have `cmake-gui` installed to do this)
+For a more interactive configuration experience, you can also run `cmake-gui ..` (obviously, you'll need to have `cmake-gui` installed to do this).
 I *highly recommend* to run this only *after* the initial `cmake` invokation (and before the `make` invocation),
 in order to get some sane defaults...
 
