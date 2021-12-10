@@ -24,7 +24,7 @@ Bugfixes go into the `develop` branch (which is the default).
 
       libfftw3-dev libsoxr-dev 
 
-- optional X-MCFX dependencies
+- optional X-MCFX dependencies (currently broken)
 
       libzita-convolver-dev
 
@@ -32,7 +32,7 @@ Bugfixes go into the `develop` branch (which is the default).
 all in one line:
 
 ~~~sh
-sudo apt install build-essential cmake pkg-config libfftw3-dev libsoxr-dev libx11-dev libxrandr-dev libxinerama-dev libfreetype-dev libxcursor-dev fst-dev libasound-dev libjack-dev libzita-convolver-dev
+sudo apt install build-essential cmake pkg-config libfftw3-dev libsoxr-dev libx11-dev libxrandr-dev libxinerama-dev libfreetype-dev libxcursor-dev fst-dev libasound-dev libjack-dev
 ~~~
 
 ## building from the cmdline
@@ -40,7 +40,7 @@ sudo apt install build-essential cmake pkg-config libfftw3-dev libsoxr-dev libx1
 ~~~sh
 mkdir build; cd build
 
-cmake -DCMAKE_VERBOSE_MAKEFILE=ON -DVSTSDK_PATH=/usr/include/pluginterfaces -DWITH_ZITA_CONVOLVER=ON ..
+cmake -DCMAKE_VERBOSE_MAKEFILE=ON -DVSTSDK_PATH=/usr/include/pluginterfaces
 make -j$(nproc)
 ~~~
 
