@@ -40,7 +40,7 @@ sudo apt install build-essential cmake pkg-config libfftw3-dev libsoxr-dev libx1
 ~~~sh
 mkdir build; cd build
 
-cmake -DCMAKE_VERBOSE_MAKEFILE=ON -DVSTSDK_PATH=/usr/include/pluginterfaces ..
+cmake -DCMAKE_VERBOSE_MAKEFILE=ON -DJUCE_COPY_PLUGIN_AFTER_BUILD=OFF -DVSTSDK_PATH=/usr/include/pluginterfaces ..
 make -j$(nproc)
 ~~~
 
